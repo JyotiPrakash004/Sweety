@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Build / cache
+dist/
+build/
+coverage/
+.vite/
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Private interview notes — do not push
+INTERVIEW_WALKTHROUGH.md
+*_INTERVIEW*.md
+interview-notes.md
+
+# Test / temp
+.tmp/
+temp/
