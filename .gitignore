@@ -23,11 +23,6 @@ Thumbs.db
 .vscode/
 *.swp
 
-# Private interview notes — do not push
-INTERVIEW_WALKTHROUGH.md
-*_INTERVIEW*.md
-interview-notes.md
-
 # Test / temp
 .tmp/
 temp/
